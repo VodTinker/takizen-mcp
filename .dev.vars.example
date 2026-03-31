@@ -1,0 +1,6 @@
+SUPABASE_URL=https://xxxx.supabase.co
+SUPABASE_SERVICE_KEY=eyJ...
+OPENROUTER_API_KEY=sk-or-...
+ADMIN_SECRET=change-me-to-a-random-strong-secret
+RESEND_API_KEY=re_...            # optional: leave blank to skip emails
+RESEND_AUDIENCE_ID=your-audience-id  # optional: Resend audience for newsletter

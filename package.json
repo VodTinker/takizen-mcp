@@ -1,0 +1,25 @@
+{
+  "name": "takizen",
+  "version": "3.1.0",
+  "description": "Persistent semantic memory for AI agents — self-hostable MCP server",
+  "license": "MIT",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.27.0",
+    "@supabase/supabase-js": "^2.98.0",
+    "openai": "^6.26.0",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@cloudflare/vitest-pool-workers": "^0.12.17",
+    "@cloudflare/workers-types": "^4.20260303.0",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.4",
+    "wrangler": "^4.68.1"
+  }
+}

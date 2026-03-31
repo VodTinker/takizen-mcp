@@ -1,0 +1,24 @@
+name = "takizen"
+main = "src/index.ts"
+compatibility_date = "2026-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+[[kv_namespaces]]
+binding = "KV"
+id = "YOUR_KV_NAMESPACE_ID"   # create with: wrangler kv namespace create takizen-kv
+
+[[routes]]
+pattern = "mcp.your-domain.com"
+custom_domain = true
+
+[triggers]
+crons = ["0 2 * * *", "0 3 * * SUN"]
+
+# Required secrets (set via `wrangler secret put <NAME>`):
+#   SUPABASE_URL
+#   SUPABASE_SERVICE_KEY
+#   OPENROUTER_API_KEY
+#   ADMIN_SECRET
+#   RESEND_API_KEY        (optional — for transactional emails)
+#   RESEND_AUDIENCE_ID    (optional — for newsletter)
+#   FRONTEND_URL          (optional — URL of your frontend, e.g. https://your-app.pages.dev)
